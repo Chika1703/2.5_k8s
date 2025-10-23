@@ -36,9 +36,9 @@
 
 ------
 ### Решение
-![1](https://github.com/Chika1703/2.5_k8s/blob/main/img/1.jpg)
-![2](https://github.com/Chika1703/2.5_k8s/blob/main/img/2.jpg)
-![3](https://github.com/Chika1703/2.5_k8s/blob/main/img/3.jpg)
+![1](https://github.com/Chika1703/2.5_k8s/blob/main/img/1.png)
+![2](https://github.com/Chika1703/2.5_k8s/blob/main/img/2.png)
+![3](https://github.com/Chika1703/2.5_k8s/blob/main/img/3.png)
 
 ------
 ### Правила приёма работы
