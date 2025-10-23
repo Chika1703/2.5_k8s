@@ -1,0 +1,39 @@
+# Настройки frontend
+frontend:
+  replicaCount: 2
+  image:
+    repository: nginx
+    tag: "1.23"
+  service:
+    type: ClusterIP
+    port: 80
+  serviceAccount:
+    create: true
+    name: ""
+
+# Настройки backend
+backend:
+  replicaCount: 2
+  image:
+    repository: nginx
+    tag: "1.24"
+  service:
+    type: ClusterIP
+    port: 8080
+  serviceAccount:
+    create: true
+    name: ""
+
+# Настройки базы данных
+db:
+  replicaCount: 1
+  image:
+    repository: postgres
+    tag: "15"
+  storage: 1Gi
+  service:
+    type: ClusterIP
+    port: 5432
+  serviceAccount:
+    create: true
+    name: ""
